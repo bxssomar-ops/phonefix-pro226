@@ -484,13 +484,7 @@ export default function Home() {
           background: white;
           box-shadow: 0 2px 14px rgba(16, 42, 82, 0.08);
         }
-        .logo {
-          color: #174a9c;
-          font-size: 20px;
-          font-weight: bold;
-          text-decoration: none;
-          white-space: nowrap;
-        }
+        .logo { color: #174a9c; font-size: 20px; font-weight: bold; text-decoration: none; white-space: nowrap; } .logoImage { width: 52px; height: 52px; object-fit: contain; border-radius: 12px; vertical-align: middle; margin-right: 10px; }
         .nav { display: flex; gap: 18px; }
         .nav a { color: #33445e; text-decoration: none; font-weight: bold; }
         .hours { color: #159947; font-size: 14px; font-weight: bold; }
