@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 
-const WHATSAPP_NUMBER = "22600000000";
+const WHATSAPP_NUMBER = "22666276532 et 57959412 70643248";
 const COMPANY = {
   name: "PhoneFix Pro 226",
   city: "Ouagadougou, Burkina Faso",
